@@ -1,0 +1,42 @@
+# Gradle files
+.gradle/
+build/
+app/build/
+
+# Android Studio / IntelliJ IDEA files
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+.idea/modules.xml
+.idea/deploymentTargetSelector.xml
+.idea/copilot.data.migration.agent.xml
+.idea/appInsightsSettings.xml
+.idea/compiler.xml
+*.iml
+*.ipr
+*.iws
+
+# Local configuration file (contains local Android SDK path, sensitive API keys)
+local.properties
+
+# Secrets & Configuration files (highly recommended to exclude from VCS)
+# Un-comment the line below if you want to keep your Firebase google-services.json private
+# app/google-services.json
+
+# Keystore / Signing files
+*.jks
+*.keystore
+*.apk
+*.aar
+*.jar
+
+# Log files
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
