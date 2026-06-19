@@ -37,14 +37,6 @@ Paw Finder is built using modern Android development practices:
 
 ---
 
-## 📸 Screenshots
-
-| Splash Screen | Home / Map View | Pet Profile | Report Missing |
-| :---: | :---: | :---: | :---: |
-| _Coming Soon_ | _Coming Soon_ | _Coming Soon_ | _Coming Soon_ |
-
----
-
 ## ⚙️ Getting Started
 
 To get a local copy of this project up and running, follow these steps:
